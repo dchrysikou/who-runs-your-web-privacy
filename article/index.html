@@ -29,6 +29,7 @@ a{color:#1a5fb4;text-underline-offset:2px}
 .button{display:inline-block;background:#2a78d6;color:#fff;text-decoration:none;font:600 16px/1 -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;padding:13px 18px;border-radius:8px;margin:0 0 28px}
 .button:hover{background:#1c5cab}
 figure{margin:28px 0}
+figcaption{font:14px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#6b6b6b;margin-top:8px}
 img{display:block;width:100%;height:auto;border:1px solid #e6e6e6;border-radius:6px}
 hr{border:0;border-top:1px solid #e6e6e6;margin:40px 0}
 @media(max-width:600px){body{font-size:18px}h1{font-size:30px}h2{font-size:23px}main{padding:28px 16px 64px}}</style>
@@ -42,6 +43,7 @@ hr{border:0;border-top:1px solid #e6e6e6;margin:40px 0}
 <p>Visiting a website feels like a simple exchange: you ask for a page, the site gives it to you. But other companies are in on it too. I call them the uninvited guests.</p>
 <p>I started thinking about this when I wrote <a href="https://dimitra.framer.website/projects/layers-of-digital-trust">The Relocation of Trust</a>, about how trust on the internet has moved out of sight, from institutions to code to maths, and got harder for ordinary people to see. I wanted to see it for myself: who is there when I visit a site, who is doing what, and which companies control the market. So I built a Chrome extension, <a href="https://chromewebstore.google.com/detail/mgpdlopglblbbieoiefelakbhnekpcmk">Who Runs Your Web</a>, that lists the companies on each page I visit, grouped by who owns them. This is what 12 days of my own browsing showed.</p>
 <p>It's one person's browsing, not a study of the web. The extension shows who was on the page, not what they did.</p>
+<figure><img src="img/dashboard.png" alt="The dashboard: companies grouped by owner, and a list of sites that need a look." width="1040" loading="lazy"><figcaption>The dashboard. This screenshot uses made-up sample data, not my browsing, so its numbers differ from the ones below.</figcaption></figure>
 <h2>One company's ad code was on 31 of the 34 sites with ads</h2>
 <p>Of the 153 sites I visited, 34 loaded code from an advertising company. Google was behind it on 31 of them. Meta was on 13 and Microsoft on 6. Between them, Google, Meta and Microsoft were on 33 of the 34.</p>
 <figure><img src="charts/2-ad-companies.png" alt="Companies serving advertising on the 34 sites that load any third-party ad code. Google 31 of 34, Meta 13, Microsoft 6, X 5, Taboola 3, Amazon 2, Criteo 1, Outbrain 1." width="1040" loading="lazy"></figure>
@@ -59,6 +61,7 @@ hr{border:0;border-top:1px solid #e6e6e6;margin:40px 0}
 <p>On 7 sites (about 5%), a tool was recording my visit: where I clicked, how far I scrolled and where the mouse moved, so the site's owner could play it back like a video. Site owners usually do this to find where visitors get stuck. Three companies ran all of these tools: Microsoft, Contentsquare and FullStory, and Microsoft and FullStory both say on their own websites that they don't sell the recordings. But nothing on the page told me, and my browser didn't either.</p>
 <h2>What you can do about it</h2>
 <p>The extension can block these guests if you turn it on. It's off by default, and you can block everyone it knows or pick companies one at a time. It can't stop ads a site shows itself, like YouTube's, or what a site passes on behind the scenes. It cuts down the guests; it doesn't lock the door.</p>
+<figure><img src="img/popup.png" alt="The toolbar popup for one page: who is on it and what was blocked." width="1040" loading="lazy"><figcaption>The toolbar popup for a single page, also with sample data. It shows who is on the page and what was blocked.</figcaption></figure>
 <h2>What these numbers can't tell you</h2>
 <ul><li><strong>Probably too low.</strong> The extension checks each page soon after it opens, so it can miss late arrivals.</li><li><strong>Just me.</strong> I'm a product designer, and my browsing leans towards tech and security sites. I left out my own work sites.</li><li><strong>A guest isn't always a spy.</strong> Some, like fonts, are harmless, and I matched them to companies by hand, so some will be wrong.</li><li><strong>I can't see what they take.</strong> The extension shows who was there, not what they did.</li></ul>
 <h2>What leaves your browser</h2>
