@@ -1,6 +1,6 @@
 # Who Runs Your Web — Privacy Policy
 
-**Last updated:** November 2026 (version 2.0.0)
+**Last updated:** December 2026 (version 2.0.1)
 
 Who Runs Your Web is a Chrome extension that shows which companies are behind the sites you visit, checks how well each site's connection is encrypted, and can optionally block ad and tracker requests. This policy explains what the extension touches, what stays on your device, and what leaves it.
 
@@ -20,7 +20,7 @@ When you visit a website, the extension automatically:
 Scan results, including the sites you visited, the scores and the third-party companies found, are stored in your browser's extension storage (`chrome.storage.local`). The extension keeps up to 500 scans and at most 3 per site, newest first. This data:
 
 - Stays on your device. We do not receive it.
-- Can be viewed, exported and deleted at any time from the extension's dashboard.
+- Can be viewed and exported at any time from the extension's dashboard. Removing the extension deletes it.
 - Is not accessible to us or to any third party unless you export it yourself.
 
 Your blocking choices (which switches are on, which sites are paused) are stored the same way.
@@ -90,7 +90,6 @@ From the extension's dashboard you can, at any time:
 - Export it as a JSON file, and import a previous export
 - Turn anonymous usage counts on or off
 - Turn ad and tracker blocking on or off, pause it for one site or everywhere
-- Clear your local scan history entirely
 
 Removing the extension deletes everything it stores on your device.
 
