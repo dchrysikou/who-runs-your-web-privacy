@@ -1,6 +1,6 @@
 # Who Runs Your Web — Privacy Policy
 
-**Last updated:** December 2026 (version 2.0.1)
+**Last updated:** December 2026 (version 2.2.0)
 
 Who Runs Your Web is a Chrome extension that shows which companies are behind the sites you visit, checks how well each site's connection is encrypted, and can optionally block ad and tracker requests. This policy explains what the extension touches, what stays on your device, and what leaves it.
 
@@ -52,18 +52,16 @@ When you switch usage counts off, nothing further is sent and the uninstall page
 
 The "What would you like to see?" link in the dashboard lets you send a message. If you use it, we receive the topic you pick, anything you type, the extension version, and an email address only if you choose to add one. Please do not include personal details or sites you visited. We use feedback only to decide what to build or fix, and we reply only if you gave an email address and asked for a reply.
 
-## AI analysis (optional)
-
-"Analyse my browsing" is optional and sends nothing unless you click it. When you do, the extension sends a summary of your recent scan history to our Supabase function, which passes it to OpenAI to write the plain-English insights. **That summary includes the domain names of sites you visited**, their scores, and the names of third-party domains found on them. It does not include full addresses, page content, or anything that identifies you. We do not store the request or the response.
-
 ## What we never collect
 
-- Your browsing history as a list of sites. The only exception is the host name sent for each scan (see above), and the domain names in the AI summary if you click the button.
+- Your browsing history as a list of sites. The only exception is the host name sent for each scan (see above).
 - Page content, form inputs, passwords, cookies, or anything you type on websites.
 - Your location, your name or your account details.
 - Anything for advertising or for sale. We do not sell, rent or trade data.
 
 An earlier version of the extension offered an opt-in "anonymous reporting" feature. It has been removed. Any reports that were still waiting on your device are deleted when the extension updates, and nothing further is sent.
+
+Versions up to 2.0.2 also had an optional "Analyse my browsing" button that sent a summary of your recent history to an AI service. It was removed in version 2.2.0. The extension no longer sends anything to an AI service.
 
 ## Permissions
 
@@ -79,8 +77,7 @@ The extension asks Chrome for these permissions and uses each only for the purpo
 ## Third-party services
 
 - **Railway** — hosts the scanning service that checks certificate and header data.
-- **Supabase** — stores the anonymous usage counts and the feedback messages described above, and runs the function that passes your request to OpenAI for the optional AI analysis.
-- **OpenAI** — writes the optional AI analysis (see above).
+- **Supabase** — stores the anonymous usage counts and the feedback messages described above.
 
 ## Your control over your data
 
